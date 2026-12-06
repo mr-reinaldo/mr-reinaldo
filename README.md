@@ -43,11 +43,11 @@ Sou graduado em **Tecnologia em Redes de Computadores** pelo **IFPB** (2023) e a
 ## 📊 Métricas de Desenvolvimento
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-154%20hrs%204%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-155%20hrs%2048%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-99%20hrs-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-103%20hrs%2018%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
@@ -88,48 +88,52 @@ Sunday                   36 commits          ████░░░░░░░�
 🕑︎ Time Zone: America/Recife
 
 💬 Programming Languages: 
-Other                    4 hrs 48 mins       ██████████░░░░░░░░░░░░░░░   38.56 % 
-Python                   3 hrs 39 mins       ███████░░░░░░░░░░░░░░░░░░   29.38 % 
-TypeScript               1 hr 24 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.26 % 
-JSON                     58 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.89 % 
-TOML                     37 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.02 % 
+Other                    4 hrs 34 mins       ██████████████████░░░░░░░   72.44 % 
+JSON                     57 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.25 % 
+Bash                     26 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.92 % 
+Go                       15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.02 % 
+Docker                   4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.07 % 
 
 🔥 Editors: 
-Antigravity Desktop      6 hrs 25 mins       █████████████░░░░░░░░░░░░   51.63 % 
-Antigravity CLI          3 hrs 23 mins       ███████░░░░░░░░░░░░░░░░░░   27.28 % 
-VS Code                  2 hrs 37 mins       █████░░░░░░░░░░░░░░░░░░░░   21.09 % 
+Antigravity Desktop      2 hrs 37 mins       ██████████░░░░░░░░░░░░░░░   41.64 % 
+VS Code                  2 hrs 25 mins       ██████████░░░░░░░░░░░░░░░   38.44 % 
+Antigravity CLI          1 hr 6 mins         ████░░░░░░░░░░░░░░░░░░░░░   17.56 % 
+Opencode Cli             8 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.36 % 
 
 🐱‍💻 Projects: 
-micro-erp                4 hrs 12 mins       ████████░░░░░░░░░░░░░░░░░   33.78 % 
-reinaldo                 3 hrs 11 mins       ██████░░░░░░░░░░░░░░░░░░░   25.69 % 
-backend                  3 hrs 8 mins        ██████░░░░░░░░░░░░░░░░░░░   25.28 % 
-Unknown Project          1 hr 1 min          ██░░░░░░░░░░░░░░░░░░░░░░░   08.29 % 
-mr-reinaldo              35 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.73 % 
+reinaldo                 2 hrs 7 mins        ████████░░░░░░░░░░░░░░░░░   33.75 % 
+Unknown Project          2 hrs 1 min         ████████░░░░░░░░░░░░░░░░░   31.97 % 
+NitroDNS                 1 hr 12 mins        █████░░░░░░░░░░░░░░░░░░░░   19.09 % 
+micro-erp                57 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.19 % 
 
 💻 Operating System: 
-Linux                    12 hrs 26 mins      █████████████████████████   100.00 % 
+Linux                    6 hrs 18 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 12 hrs 6 mins (97.34%)
+⏱ AI Coding Time: 6 hrs 18 mins (100.0%)
 
-✍️ 0 lines written by AI, 91 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
-🔤 397,033 Input Tokens, 18,819 Output Tokens
+🔤 635,841 Input Tokens, 72,427 Output Tokens
 
-💵 $0.81 Estimated AI Cost This Week
+💵 $9.08 Estimated AI Cost This Week
 
-🧠 10 AI Sessions, 208 AI Prompts
+🧠 20 AI Sessions, 72 AI Prompts
 
+DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Ergo                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Qwen                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 233 characters per prompt
-🔁 Iterative Prompter — average 21 prompts per session
-🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
+🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
+📝 Concise Prompter — average 278 characters per prompt
+🔁 Iterative Prompter — average 4 prompts per session
+🚀 High AI Trust — 0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -149,5 +153,5 @@ Jupyter Notebook         1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/mr-reinaldo/mr-reinaldo/main/assets/bar_graph.png)
 
 
- Last Updated on 29/11/2026 11:07:02 UTC
+ Last Updated on 06/12/2026 11:01:00 UTC
 <!--END_SECTION:waka-->
