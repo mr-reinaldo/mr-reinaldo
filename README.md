@@ -43,42 +43,38 @@ Sou graduado em **Tecnologia em Redes de Computadores** pelo **IFPB** (2023) e a
 ## 📊 Métricas de Desenvolvimento
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-155%20hrs%2048%20mins-blue?style=flat)
-
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-103%20hrs%2018%20mins-blue?style=flat)
-
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 11.9 kB Used in GitHub's Storage 
+> 📦 14.2 kB Used in GitHub's Storage 
  > 
-> 🏆 21 Contributions in the Year 2026
+> 🏆 50 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
-> 📜 22 Public Repositories 
+> 📜 23 Public Repositories 
  > 
 > 🔑 1 Private Repositories 
  > 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                31 commits          ███░░░░░░░░░░░░░░░░░░░░░░   12.40 % 
-🌆 Daytime                101 commits         ██████████░░░░░░░░░░░░░░░   40.40 % 
-🌃 Evening                97 commits          ██████████░░░░░░░░░░░░░░░   38.80 % 
-🌙 Night                  21 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   08.40 % 
+🌞 Morning                44 commits          ████░░░░░░░░░░░░░░░░░░░░░   14.72 % 
+🌆 Daytime                107 commits         █████████░░░░░░░░░░░░░░░░   35.79 % 
+🌃 Evening                103 commits         █████████░░░░░░░░░░░░░░░░   34.45 % 
+🌙 Night                  45 commits          ████░░░░░░░░░░░░░░░░░░░░░   15.05 % 
 ```
-📅 **I'm Most Productive on Wednesday** 
+📅 **I'm Most Productive on Sunday** 
 
 ```text
-Monday                   34 commits          ███░░░░░░░░░░░░░░░░░░░░░░   13.60 % 
-Tuesday                  28 commits          ███░░░░░░░░░░░░░░░░░░░░░░   11.20 % 
-Wednesday                55 commits          ██████░░░░░░░░░░░░░░░░░░░   22.00 % 
-Thursday                 49 commits          █████░░░░░░░░░░░░░░░░░░░░   19.60 % 
-Friday                   14 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   05.60 % 
-Saturday                 34 commits          ███░░░░░░░░░░░░░░░░░░░░░░   13.60 % 
-Sunday                   36 commits          ████░░░░░░░░░░░░░░░░░░░░░   14.40 % 
+Monday                   34 commits          ███░░░░░░░░░░░░░░░░░░░░░░   11.37 % 
+Tuesday                  28 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   09.36 % 
+Wednesday                55 commits          █████░░░░░░░░░░░░░░░░░░░░   18.39 % 
+Thursday                 59 commits          █████░░░░░░░░░░░░░░░░░░░░   19.73 % 
+Friday                   20 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.69 % 
+Saturday                 34 commits          ███░░░░░░░░░░░░░░░░░░░░░░   11.37 % 
+Sunday                   69 commits          ██████░░░░░░░░░░░░░░░░░░░   23.08 % 
 ```
 
 
@@ -88,62 +84,58 @@ Sunday                   36 commits          ████░░░░░░░�
 🕑︎ Time Zone: America/Recife
 
 💬 Programming Languages: 
-Other                    4 hrs 34 mins       ██████████████████░░░░░░░   72.44 % 
-JSON                     57 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.25 % 
-Bash                     26 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.92 % 
-Go                       15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.02 % 
-Docker                   4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.07 % 
+Other                    1 hr 53 mins        █████████████░░░░░░░░░░░░   51.13 % 
+JSON                     58 mins             ███████░░░░░░░░░░░░░░░░░░   26.23 % 
+Python                   50 mins             ██████░░░░░░░░░░░░░░░░░░░   22.64 % 
 
 🔥 Editors: 
-Antigravity Desktop      2 hrs 37 mins       ██████████░░░░░░░░░░░░░░░   41.64 % 
-VS Code                  2 hrs 25 mins       ██████████░░░░░░░░░░░░░░░   38.44 % 
-Antigravity CLI          1 hr 6 mins         ████░░░░░░░░░░░░░░░░░░░░░   17.56 % 
-Opencode Cli             8 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.36 % 
+Antigravity Desktop      1 hr 52 mins        █████████████░░░░░░░░░░░░   50.66 % 
+VS Code                  1 hr 20 mins        █████████░░░░░░░░░░░░░░░░   36.21 % 
+Copilot CLI              28 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.08 % 
+Antigravity CLI          0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 % 
+Copilot                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🐱‍💻 Projects: 
-reinaldo                 2 hrs 7 mins        ████████░░░░░░░░░░░░░░░░░   33.75 % 
-Unknown Project          2 hrs 1 min         ████████░░░░░░░░░░░░░░░░░   31.97 % 
-NitroDNS                 1 hr 12 mins        █████░░░░░░░░░░░░░░░░░░░░   19.09 % 
-micro-erp                57 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.19 % 
+Unknown Project          1 hr 15 mins        █████████░░░░░░░░░░░░░░░░   34.19 % 
+micro-erp                1 hr 15 mins        ████████░░░░░░░░░░░░░░░░░   33.87 % 
+network_sim              50 mins             ██████░░░░░░░░░░░░░░░░░░░   22.64 % 
+reinaldo                 20 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.30 % 
 
 💻 Operating System: 
-Linux                    6 hrs 18 mins       █████████████████████████   100.00 % 
+Linux                    3 hrs 41 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 6 hrs 18 mins (100.0%)
+⏱ AI Coding Time: 3 hrs 27 mins (93.67%)
 
-✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
+✍️ 0 lines written by AI, 207 lines written by hand (0.0% AI-written)
 
-🔤 635,841 Input Tokens, 72,427 Output Tokens
+🔤 529,335 Input Tokens, 66,330 Output Tokens
 
-💵 $9.08 Estimated AI Cost This Week
+💵 $2.29 Estimated AI Cost This Week
 
-🧠 20 AI Sessions, 72 AI Prompts
+🧠 6 AI Sessions, 44 AI Prompts
 
-DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-Ergo                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-Qwen                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
-📝 Concise Prompter — average 278 characters per prompt
-🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 0% of changed lines were hand-edited
+🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
+📝 Concise Prompter — average 97 characters per prompt
+🔁 Iterative Prompter — average 7 prompts per session
+🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
 
 ```text
-Python                   7 repos             ██████████░░░░░░░░░░░░░░░   41.18 % 
-Shell                    3 repos             ████░░░░░░░░░░░░░░░░░░░░░   17.65 % 
-JavaScript               3 repos             ████░░░░░░░░░░░░░░░░░░░░░   17.65 % 
-Vue                      2 repos             ███░░░░░░░░░░░░░░░░░░░░░░   11.76 % 
-Jupyter Notebook         1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   05.88 % 
+Python                   7 repos             ██████████░░░░░░░░░░░░░░░   38.89 % 
+Shell                    3 repos             ████░░░░░░░░░░░░░░░░░░░░░   16.67 % 
+Vue                      2 repos             ███░░░░░░░░░░░░░░░░░░░░░░   11.11 % 
+TypeScript               1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   05.56 % 
+Jupyter Notebook         1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   05.56 % 
 ```
 
 
@@ -153,5 +145,5 @@ Jupyter Notebook         1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/mr-reinaldo/mr-reinaldo/main/assets/bar_graph.png)
 
 
- Last Updated on 06/12/2026 11:01:00 UTC
+ Last Updated on 13/12/2026 16:45:05 UTC
 <!--END_SECTION:waka-->
