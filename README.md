@@ -43,13 +43,17 @@ Sou graduado em **Tecnologia em Redes de Computadores** pelo **IFPB** (2023) e a
 ## 📊 Métricas de Desenvolvimento
 
 <!--START_SECTION:waka-->
-![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-167%20hrs%2013%20mins-blue?style=flat)
+
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-119%20hrs%201%20min-blue?style=flat)
+
+![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 14.2 kB Used in GitHub's Storage 
+> 📦 15.4 kB Used in GitHub's Storage 
  > 
-> 🏆 50 Contributions in the Year 2026
+> 🏆 51 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -60,21 +64,21 @@ Sou graduado em **Tecnologia em Redes de Computadores** pelo **IFPB** (2023) e a
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                44 commits          ████░░░░░░░░░░░░░░░░░░░░░   14.72 % 
-🌆 Daytime                107 commits         █████████░░░░░░░░░░░░░░░░   35.79 % 
-🌃 Evening                103 commits         █████████░░░░░░░░░░░░░░░░   34.45 % 
-🌙 Night                  45 commits          ████░░░░░░░░░░░░░░░░░░░░░   15.05 % 
+🌞 Morning                44 commits          ████░░░░░░░░░░░░░░░░░░░░░   14.67 % 
+🌆 Daytime                108 commits         █████████░░░░░░░░░░░░░░░░   36.00 % 
+🌃 Evening                103 commits         █████████░░░░░░░░░░░░░░░░   34.33 % 
+🌙 Night                  45 commits          ████░░░░░░░░░░░░░░░░░░░░░   15.00 % 
 ```
 📅 **I'm Most Productive on Sunday** 
 
 ```text
-Monday                   34 commits          ███░░░░░░░░░░░░░░░░░░░░░░   11.37 % 
-Tuesday                  28 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   09.36 % 
-Wednesday                55 commits          █████░░░░░░░░░░░░░░░░░░░░   18.39 % 
-Thursday                 59 commits          █████░░░░░░░░░░░░░░░░░░░░   19.73 % 
-Friday                   20 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.69 % 
-Saturday                 34 commits          ███░░░░░░░░░░░░░░░░░░░░░░   11.37 % 
-Sunday                   69 commits          ██████░░░░░░░░░░░░░░░░░░░   23.08 % 
+Monday                   35 commits          ███░░░░░░░░░░░░░░░░░░░░░░   11.67 % 
+Tuesday                  28 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   09.33 % 
+Wednesday                55 commits          █████░░░░░░░░░░░░░░░░░░░░   18.33 % 
+Thursday                 59 commits          █████░░░░░░░░░░░░░░░░░░░░   19.67 % 
+Friday                   20 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.67 % 
+Saturday                 34 commits          ███░░░░░░░░░░░░░░░░░░░░░░   11.33 % 
+Sunday                   69 commits          ██████░░░░░░░░░░░░░░░░░░░   23.00 % 
 ```
 
 
@@ -84,48 +88,50 @@ Sunday                   69 commits          ██████░░░░░�
 🕑︎ Time Zone: America/Recife
 
 💬 Programming Languages: 
-Other                    1 hr 53 mins        █████████████░░░░░░░░░░░░   51.13 % 
-JSON                     58 mins             ███████░░░░░░░░░░░░░░░░░░   26.23 % 
-Python                   50 mins             ██████░░░░░░░░░░░░░░░░░░░   22.64 % 
+TypeScript               3 hrs 46 mins       ████████░░░░░░░░░░░░░░░░░   32.45 % 
+Other                    1 hr 58 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.96 % 
+Vue                      1 hr 20 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.54 % 
+YAML                     1 hr 6 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   09.60 % 
+Python                   56 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.13 % 
 
 🔥 Editors: 
-Antigravity Desktop      1 hr 52 mins        █████████████░░░░░░░░░░░░   50.66 % 
-VS Code                  1 hr 20 mins        █████████░░░░░░░░░░░░░░░░   36.21 % 
-Copilot CLI              28 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.08 % 
-Antigravity CLI          0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 % 
-Copilot                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Copilot CLI              4 hrs 31 mins       ██████████░░░░░░░░░░░░░░░   38.87 % 
+Antigravity Desktop      3 hrs 57 mins       █████████░░░░░░░░░░░░░░░░   34.02 % 
+VS Code                  1 hr 34 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.61 % 
+Copilot                  1 hr 34 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.50 % 
 
 🐱‍💻 Projects: 
-Unknown Project          1 hr 15 mins        █████████░░░░░░░░░░░░░░░░   34.19 % 
-micro-erp                1 hr 15 mins        ████████░░░░░░░░░░░░░░░░░   33.87 % 
-network_sim              50 mins             ██████░░░░░░░░░░░░░░░░░░░   22.64 % 
-reinaldo                 20 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.30 % 
+gerador-documentos-oficia6 hrs 37 mins       ██████████████░░░░░░░░░░░   56.98 % 
+micro-erp                2 hrs 2 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.49 % 
+Unknown Project          1 hr 54 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.45 % 
+network_sim              56 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.13 % 
+gerador-documentos-oficia6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.96 % 
 
 💻 Operating System: 
-Linux                    3 hrs 41 mins       █████████████████████████   100.00 % 
+Linux                    11 hrs 37 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 3 hrs 27 mins (93.67%)
+⏱ AI Coding Time: 10 hrs 33 mins (90.86%)
 
-✍️ 0 lines written by AI, 207 lines written by hand (0.0% AI-written)
+✍️ 5,018 lines written by AI, 8 lines written by hand (99.84% AI-written)
 
-🔤 529,335 Input Tokens, 66,330 Output Tokens
+🔤 7,149,804 Input Tokens, 2,184,454 Output Tokens
 
-💵 $2.29 Estimated AI Cost This Week
+💵 $10.67 Estimated AI Cost This Week
 
-🧠 6 AI Sessions, 44 AI Prompts
+🧠 10 AI Sessions, 87 AI Prompts
 
+GPT                      5,564 lines         █████████████████████████   100.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 97 characters per prompt
-🔁 Iterative Prompter — average 7 prompts per session
-🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
+🤖 AI-Driven — 99.84% of written lines came from AI
+📄 Detailed Prompter — average 654 characters per prompt
+🔁 Iterative Prompter — average 9 prompts per session
+🚀 High AI Trust — 0.3% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -145,5 +151,5 @@ Jupyter Notebook         1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/mr-reinaldo/mr-reinaldo/main/assets/bar_graph.png)
 
 
- Last Updated on 13/12/2026 16:45:05 UTC
+ Last Updated on 20/12/2026 08:48:15 UTC
 <!--END_SECTION:waka-->
